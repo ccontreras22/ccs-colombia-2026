@@ -1,0 +1,15 @@
+# Large original videos (use compressed versions)
+project-videos/en-el-barrio-1.mp4
+
+# Very large inspiration videos (400MB+)
+inspiration-media/youtube-My Bad Sister - Inside The UK's Rave Underground.mp4
+
+# Export attempts and working directories
+google-slides-export/
+capture_slides.py
+capture_slides_fixed.py
+capture_missing_slides.sh
+create_composite.py
+
+# macOS
+.DS_Store
